@@ -124,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0263-ugly-number](https://github.com/arnavghai07/DSA/tree/master/0263-ugly-number) |
 | [0292-nim-game](https://github.com/arnavghai07/DSA/tree/master/0292-nim-game) |
 | [0326-power-of-three](https://github.com/arnavghai07/DSA/tree/master/0326-power-of-three) |
+| [0367-valid-perfect-square](https://github.com/arnavghai07/DSA/tree/master/0367-valid-perfect-square) |
 | [0371-sum-of-two-integers](https://github.com/arnavghai07/DSA/tree/master/0371-sum-of-two-integers) |
 | [0412-fizz-buzz](https://github.com/arnavghai07/DSA/tree/master/0412-fizz-buzz) |
 | [0441-arranging-coins](https://github.com/arnavghai07/DSA/tree/master/0441-arranging-coins) |
@@ -422,6 +423,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/arnavghai07/DSA/tree/master/0069-sqrtx) |
 | [0209-minimum-size-subarray-sum](https://github.com/arnavghai07/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0349-intersection-of-two-arrays](https://github.com/arnavghai07/DSA/tree/master/0349-intersection-of-two-arrays) |
+| [0367-valid-perfect-square](https://github.com/arnavghai07/DSA/tree/master/0367-valid-perfect-square) |
 | [0441-arranging-coins](https://github.com/arnavghai07/DSA/tree/master/0441-arranging-coins) |
 | [0713-subarray-product-less-than-k](https://github.com/arnavghai07/DSA/tree/master/0713-subarray-product-less-than-k) |
 | [0888-fair-candy-swap](https://github.com/arnavghai07/DSA/tree/master/0888-fair-candy-swap) |
