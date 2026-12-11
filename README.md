@@ -560,6 +560,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0371-sum-of-two-integers](https://github.com/arnavghai07/DSA/tree/master/0371-sum-of-two-integers) |
 | [0401-binary-watch](https://github.com/arnavghai07/DSA/tree/master/0401-binary-watch) |
 | [0832-flipping-an-image](https://github.com/arnavghai07/DSA/tree/master/0832-flipping-an-image) |
+| [1009-complement-of-base-10-integer](https://github.com/arnavghai07/DSA/tree/master/1009-complement-of-base-10-integer) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/arnavghai07/DSA/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1486-xor-operation-in-an-array](https://github.com/arnavghai07/DSA/tree/master/1486-xor-operation-in-an-array) |
 | [2351-first-letter-to-appear-twice](https://github.com/arnavghai07/DSA/tree/master/2351-first-letter-to-appear-twice) |
